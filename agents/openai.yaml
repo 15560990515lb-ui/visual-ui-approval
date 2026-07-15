@@ -1,0 +1,4 @@
+interface:
+  display_name: "Visual UI Approval"
+  short_description: "Require visual approval and final UI checks"
+  default_prompt: "Compare visual directions, wait for approval, then verify the finished UI against the selected direction before delivery."
